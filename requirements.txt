@@ -1,0 +1,6 @@
+requests
+pillow
+numpy
+torch
+transformers>=4.40.0
+janus @ git+https://github.com/deepseek-ai/Janus.git
