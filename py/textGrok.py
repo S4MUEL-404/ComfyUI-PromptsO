@@ -59,9 +59,8 @@ class S4TextWithGrok:
                     }
                 ),
                 "model": (
-                    "COMBO",
+                    ["grok-4-latest", "grok-4-base", "grok-2-latest", "grok-2-base", "grok-2-1212"],
                     {
-                        "options": ["grok-beta", "grok-2-latest", "grok-2-1212", "grok-2-vision-1212", "grok-4-latest"],
                         "default": "grok-4-latest",
                         "tooltip": "Choose Grok model",
                     },

@@ -55,9 +55,8 @@ class S4TextWithDeepseek:
                     }
                 ),
                 "model": (
-                    "COMBO",
+                    ["deepseek-chat", "deepseek-reasoner"],
                     {
-                        "options": ["deepseek-chat", "deepseek-reasoner"],
                         "default": "deepseek-chat",
                         "tooltip": "Choose Deepseek model",
                     },
