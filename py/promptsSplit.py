@@ -65,7 +65,7 @@ class S4PromptsSplit:
             "Comma": ",",
             "Semicolon": ";",
             "Space": " ",
-            "Newline": "\\n",
+            "Newline": "\n",
             "Forward Slash": "/",
             "Custom": custom_delimiter
         }

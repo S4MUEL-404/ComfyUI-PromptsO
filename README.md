@@ -1,8 +1,15 @@
 # ComfyUI-PromptsO
 
-**Version: 1.1.0**
+**Version: 1.1.1**
 
 A comprehensive AI API integration and prompt processing toolkit for ComfyUI, providing powerful text and image generation capabilities with advanced prompt manipulation tools.
+
+## 📝 Update Log
+
+### Version 1.1.1
+- **Bug Fix**: Fixed **💀Prompts Split** node newline delimiter not working correctly
+  - Resolved issue where selecting "Newline" as delimiter failed to split text by line breaks
+  - Text can now be properly split using newline characters
 
 ## 🚀 Features
 
