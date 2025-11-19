@@ -1,5 +1,6 @@
 # Ignore summary_md directory
 summary_md/
+WARP.md
 
 # Python
 __pycache__/

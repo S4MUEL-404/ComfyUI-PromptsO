@@ -18,6 +18,7 @@ from .py.promptsInput import S4PromptsInput
 from .py.promptsSplit import S4PromptsSplit
 from .py.promptsReplace import S4PromptsReplace
 from .py.promptsFromJanusPro import S4PromptsFromJanusPro
+from .py.anyToString import S4AnyToString
 
 # Node class mappings
 NODE_CLASS_MAPPINGS = {
@@ -34,6 +35,7 @@ NODE_CLASS_MAPPINGS = {
     "💀S4PromptsSplit": S4PromptsSplit,
     "💀S4PromptsReplace": S4PromptsReplace,
     "💀S4PromptsFromJanusPro": S4PromptsFromJanusPro,
+    "💀S4AnyToString": S4AnyToString,
 }
 
 # Node display name mappings
@@ -51,6 +53,7 @@ NODE_DISPLAY_NAME_MAPPINGS = {
     "💀S4PromptsSplit": "💀Prompts Split",
     "💀S4PromptsReplace": "💀Prompts Replace",
     "💀S4PromptsFromJanusPro": "💀Prompts from Janus Pro",
+    "💀S4AnyToString": "💀Prompts Any To String",
 }
 
 __all__ = ["NODE_CLASS_MAPPINGS", "NODE_DISPLAY_NAME_MAPPINGS"]
